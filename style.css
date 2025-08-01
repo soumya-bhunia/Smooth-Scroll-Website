@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(255, 255, 255);
+    font-family: "Bitcount", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+html,body{
+    height: 100vh;
+    width: 100%;
+}
+
+.main{
+    /* height: 100v; */
+    width: 100%;
+    padding: 6.5vh;
+    background-color: rgb(101, 70, 147);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    /* background-color: rgba(0, 0, 0, 0); */
+    align-items: center;
+    justify-content: center;
+    /* width: 600px; */
+    flex-direction: column;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 15px;
+    height: 500px;
+    top:8vh;
+    position: sticky;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 60px 5px white;
+    border: 2px solid white;
+    background-color: rgb(65, 24, 126);
+}
+
+.card img{
+    background: transparent;
+    height: 200px;
+    /* background-color: rgb(78, 48, 128); */
+    /* width: 200px; */
+
+}
+
+.card h1{
+    background: transparent;
+    color: rgb(253, 253, 253);
+    font-size: 40px;
+}
